@@ -773,3 +773,11 @@ Quick reference for save file repository and parser responsibilities.
 
 This project is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License.  
 See the LICENSE file for full details.
+
+#### AI Agent Marketplace Index And Router | [API Doc](https://www.deepnlp.org/doc/ai_agent_marketplace)
+[![AI Agent Marketplace and Router Badge](https://www.deepnlp.org/api/ai_agent_marketplace/svg?name=joeloverbeck/living-narrative-engine&badge_type=review)](https://www.deepnlp.org/store/ai-agent/ai-agent/pub-joeloverbeck/living-narrative-engine)
+
+```
+curl 'https://www.deepnlp.org/api/ai_agent_marketplace/v2?id=joeloverbeck/living-narrative-engine'
+```
+    
